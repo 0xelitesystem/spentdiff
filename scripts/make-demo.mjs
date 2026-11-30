@@ -88,7 +88,7 @@ const GEO_BLOCK = [
   '<script type="application/ld+json">' + JSON.stringify(JSON_LD) + '</' + 'script>',
 ].join('\n');
 
-/** The strings the published page must carry (BUILD-SOP "GEO"), checked after the block is in. */
+/** The strings the published page must carry (the GEO checklist), checked after the block is in. */
 const GEO_NEEDLES = [
   '<link rel="canonical" href="' + PAGE_URL + '">',
   'property="og:title"',
